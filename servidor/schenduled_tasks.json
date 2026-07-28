@@ -1,0 +1,17 @@
+{
+  "tasks": [
+    {
+      "id": "recordatorio_diario",
+      "trigger": {
+        "type": "cron",
+        "args": {"hour": 9, "minute": 0}
+      },
+      "request_data": {
+        "title": "Recordatorio diario",
+        "message": "Hora de revisar las tareas",
+        "channels": ["desktop", "email"],
+        "recipient": "usuario@example.com"
+      }
+    }
+  ]
+}

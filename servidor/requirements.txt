@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+notify-py>=0.3.0
+redis
+rq
+cryptography
+requests
+python-multipart
+pytest
+pytest-asyncio
+httpx
+apscheduler
